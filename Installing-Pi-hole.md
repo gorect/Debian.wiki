@@ -27,6 +27,6 @@ Now that your PiHole is setup, you can test that it is running by running the fo
 ping pi.hole
 ```
 And as long as it is returning the ipaddress that you set up for your dns then you are good to go!
-_Note: Don't forget to either manually point your devices to this new server. Or for the best ecperience, edit the DNS entry in your router and point it to your PiHole's IP address._
+_Note: Don't forget to either manually point your devices to this new server. Or for the best experience, edit the DNS entry in your router and point it to your PiHole's IP address._
 
 -CtG
